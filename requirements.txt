@@ -5,3 +5,5 @@ numpy
 pandas
 statsmodels
 scipy
+gunicorn
+scikit-learn
